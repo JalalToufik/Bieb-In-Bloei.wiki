@@ -35,8 +35,7 @@ Navigatie menu mobile first met hamburger icon gemaakt.
 Hero slider werkend maken.
 
 * 16 mei:
-Pull-request aangemaakt en besproken met Duneya.
-Ivar is ons team komen versterken.
+Button componenten maken met drie varianten en Ivar is ons team komen versterken.
 
 * 23 mei:
 Slider card responsive maken.
