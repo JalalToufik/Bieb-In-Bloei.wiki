@@ -1,3 +1,18 @@
+# Algemene feedback en aanpassingen:
+
+## Feedback Joost:
+Niet te lang hangen bij herdesignen, begin sneller met code bouwen!
+
+<img width="887" alt="Scherm­afbeelding 2024-08-21 om 13 10 27" src="https://github.com/user-attachments/assets/2d5ee803-156c-4313-86af-9a3dab153541">
+
+
+## Vergadering met Mariska: 
+Voortgang besproken en feedback verwerkt. Mariska was zeer tevreden met de vergelijking tussen oude en nieuwe ontwerpen.
+
+## Feedback Cyd en Berat: 
+Headers aantrekkelijker gemaakt, knopformaten aangepast en achtergrondkleur bij partners-sectie verwijderd.
+Sitemap en homepage presentatie: Mariska en Rosa waren zeer tevreden. Rosa bood aan om een logo te ontwerpen.
+
 # Stand-ups 
 * Frequentie: Elke maandag, donderdag en vrijdag
 
@@ -52,16 +67,10 @@ Contact pagina maken met formulier.
 * 31 mei:
 Page transition fixen.
 
-### Algemene feedback en aanpassingen:
 
-Vergadering met Mariska: Voortgang besproken en feedback verwerkt. Mariska was zeer tevreden met de vergelijking tussen oude en nieuwe ontwerpen.
+# Workshops
 
-Feedback Cyd en Berat: Headers aantrekkelijker gemaakt, knopformaten aangepast en achtergrondkleur bij partners-sectie verwijderd.
-Sitemap en homepage presentatie: Mariska en Rosa waren zeer tevreden. Rosa bood aan om een logo te ontwerpen.
-
-## Workshops
-
-### Workshop van Cyd
+## Workshop van Cyd
 
 Wat je hebt geleerd van Cyd's verhaal:
 
@@ -71,7 +80,7 @@ Wat je hebt geleerd van Cyd's verhaal:
 * Tips voor animaties: Oefening baart kunst, bij twijfel kies ease out, less is more, wees consistent, niet repetitief.
 * Tools: Cyd werkt vooral met Wordpress, 3js en Gsap.
 
-### Workshop van Jad
+## Workshop van Jad
 
 Wat je hebt geleerd over View Transitions API:
 
@@ -80,7 +89,7 @@ Wat je hebt geleerd over View Transitions API:
 * Mogelijkheden: Je kunt animaties maken met kaarten, dark/light mode wijzigingen, en overgangen tussen pagina's met cirkels die groter worden.
 * Toepassingen: De API is flexibel en kan worden gebruikt voor CSS grids, back button navigatie, en in de toekomst mogelijk ook voor multi-page apps.
 
-### Talk van Joost
+## Talk van Joost
 
 Wat ik heb geleerd over het maken van progressive enhanced formulieren:
 
