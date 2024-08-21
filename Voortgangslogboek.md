@@ -26,7 +26,7 @@ Design review met Mariska: Kleine aanpassingen (gedocumenteerd in mijn wiki).
 Design review met Cyd en Berat (gedetailleerd gedocumenteerd in mijn wiki).
 
 * 26 april:
-Repository gekloond en eerste code geschreven.
+Repository gekloond en eerste code geschreven en Timeline aangemaakt in projectboard.
 
 * 6 mei:
 Hero headers (behalve homepage) gemaakt en content toegevoegd aan de API.
