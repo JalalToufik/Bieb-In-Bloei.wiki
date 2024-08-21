@@ -17,7 +17,7 @@ Projectboard aangemaakt en taken verdeeld.
 Eerste schetsen voor de homepage gemaakt en sitemap opgezet.
 
 * 20 april:
-Website design in Figma: Mobile-first ontwerp, kleurentesten en afstemming op Mariska's wensen.
+Website design in Figma ontwerp, kleurentesten en afstemming op Mariska's wensen.
 
 * 21 april:
 Design review met Mariska: Kleine aanpassingen (gedocumenteerd in mijn wiki).
@@ -29,32 +29,29 @@ Design review met Cyd en Berat (gedetailleerd gedocumenteerd in mijn wiki).
 Repository gekloond en eerste code geschreven en Timeline aangemaakt in projectboard.
 
 * 6 mei:
-Hero headers (behalve homepage) gemaakt en content toegevoegd aan de API.
+Navigatie menu mobile first met hamburger icon gemaakt.
 
 * 13 mei:
-Mobile-first ontwikkeling: Semantisch HTML, alt-teksten en lazy loading voor afbeeldingen.
+Hero slider werkend maken.
 
 * 16 mei:
-Pull-request aangemaakt en besproken met Jalal.
+Pull-request aangemaakt en besproken met Duneya.
 Ivar is ons team komen versterken.
 
-* 17 mei:
-Start overzichtspagina en componenten in Hygraph, data toegevoegd aan de API.
-
 * 23 mei:
-Overzichtspagina voor stekjes en zaden voltooid en pull-request ingediend.
+Slider card responsive maken.
 
 * 24 mei:
-Bugfixing - Afbeeldingsproblemen opgelost met hulp van klasgenoten.
+Bugfixing - Vercel deploy.
 
 * 27 mei:
-Start content toevoegen aan Hygraph voor details pagina.
+Buurtcampus component maken.
 
 * 30 mei:
-Details pagina coderen: Complexiteit van de [slug] aangepakt.
+Contact pagina maken met formulier.
 
 * 31 mei:
-Details pagina afgerond en pull-request ingediend.
+Page transition fixen.
 
 ### Algemene feedback en aanpassingen:
 
