@@ -5,6 +5,8 @@ Niet te lang hangen bij herdesignen, begin sneller met code bouwen!
 
 <img width="887" alt="Scherm­afbeelding 2024-08-21 om 13 10 27" src="https://github.com/user-attachments/assets/2d5ee803-156c-4313-86af-9a3dab153541">
 
+Dit ben ik serieus gaan nemen door direct eerste PR te versturen: https://github.com/fdnd-agency/buurtcampus-oost/pull/45
+
 
 ## Vergadering met Mariska: 
 Voortgang besproken en feedback verwerkt. Mariska was zeer tevreden met de vergelijking tussen oude en nieuwe ontwerpen.
